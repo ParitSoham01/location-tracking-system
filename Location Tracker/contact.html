@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us - Smart College Location Tracker</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    /* Background image added */
+    background-image: url("https://media.collegedekho.com/media/img/institute/crawled_images/None/SV1.jpg"); /* Replace with actual SVERI image URL */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white; /* Makes text readable */
+}
+
+/* Header */
+
+header{
+    background: rgba(0,33,71,0.9); /* semi-transparent so background is slightly visible */
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Contact Section */
+
+.contact{
+    text-align:center;
+    padding:40px;
+    background: rgba(0,0,0,0.5); /* semi-transparent overlay for readability */
+    margin: 20px auto;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+}
+
+.box{
+    background: rgba(255,255,255,0.9); /* form box with semi-transparent white */
+    color: #000; /* text inside box black for readability */
+    width: 100%;
+    margin:auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+input, textarea{
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    padding:10px 20px;
+    background:#002147;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#004080;
+}
+
+#msg{
+    color:green;
+    margin-top:15px;
+}
+
+/* Footer */
+
+footer{
+    background: rgba(0,33,71,0.9);
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:80px;
+}
+
+</style>
+
+<script>
+function sendMessage(){
+    document.getElementById("msg").innerHTML =
+    "Your message has been sent successfully!";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Smart College Location Tracker</h1>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="login page.html">Login</a>
+  <a href="map.html">Map</a>
+  <a href="scanner.html">Scanner</a>
+  <a href="setting.html">Settings</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<div class="contact">
+
+<h2>Contact Us</h2>
+<p>If you have any questions or issues, feel free to contact us.</p>
+
+<div class="box">
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="4" placeholder="Your Message"></textarea>
+<br>
+<button onclick="sendMessage()">Send Message</button>
+<p id="msg"></p>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Smart College Location Tracker | Campus Navigation System</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
